@@ -38,6 +38,6 @@
   "devDependencies": {
     "@babel/preset-env": "^7.16.11",
     "babel-loader": "^8.2.3",
-    "webpack": "^5.69.1"
+    "webpack": "^5.105.2"
   }
 }
